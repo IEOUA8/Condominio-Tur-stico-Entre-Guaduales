@@ -77,3 +77,10 @@ npm run build && npm run start
 Sitio completo y funcional (frontend + reserva por WhatsApp). Pendiente: completar datos
 reales del cliente ([`PENDIENTES.md`](./PENDIENTES.md)) y, a futuro, backend/panel
 administrativo/checkout descritos en el documento maestro.
+
+### Imágenes estáticas
+
+`npm run images:prepare` genera variantes WebP con nombres basados en el contenido
+y actualiza el manifiesto `prepared-images.json`. Se ejecuta automáticamente
+antes de desarrollo y compilación. Next selecciona una variante según el ancho
+de pantalla y la sirve como archivo estático desde el CDN.

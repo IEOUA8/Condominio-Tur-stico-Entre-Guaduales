@@ -99,7 +99,7 @@ export function PhotoGrid({
                 src={photos[index].src}
                 alt={photos[index].alt}
                 fill
-                sizes="90vw"
+                unoptimized
                 className="rounded-2xl object-contain"
               />
             </div>

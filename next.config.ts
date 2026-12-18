@@ -2,10 +2,13 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   images: {
-    // Sirve AVIF (y WebP como respaldo) a los navegadores compatibles.
-    // Con esto, todas las imágenes que pasan por next/image se entregan
-    // optimizadas y en formatos modernos sin convertir los archivos fuente.
-    formats: ["image/avif", "image/webp"],
+    loader: "custom",
+    loaderFile: "./static-image-loader.ts",
+    deviceSizes: [640, 960, 1440, 1920],
+    imageSizes: [128, 320],
+  },
+  async headers() {
+    return [{ source: "/prepared-images/:path*", headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }] }];
   },
 };
 
