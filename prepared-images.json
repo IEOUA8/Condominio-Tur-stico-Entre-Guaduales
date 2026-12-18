@@ -1,0 +1,594 @@
+{
+  "/brand/Favicon.png": {
+    "128": "/prepared-images/387bff930668d6f76751-128.webp",
+    "320": "/prepared-images/387bff930668d6f76751-320.webp",
+    "640": "/prepared-images/387bff930668d6f76751-640.webp",
+    "960": "/prepared-images/387bff930668d6f76751-960.webp",
+    "1440": "/prepared-images/387bff930668d6f76751-1254.webp",
+    "1920": "/prepared-images/387bff930668d6f76751-1254.webp"
+  },
+  "/brand/logo-dark.jpg": {
+    "128": "/prepared-images/985fd809592f9b981c7f-128.webp",
+    "320": "/prepared-images/985fd809592f9b981c7f-320.webp",
+    "640": "/prepared-images/985fd809592f9b981c7f-640.webp",
+    "960": "/prepared-images/985fd809592f9b981c7f-799.webp",
+    "1440": "/prepared-images/985fd809592f9b981c7f-799.webp",
+    "1920": "/prepared-images/985fd809592f9b981c7f-799.webp"
+  },
+  "/brand/logo-header-dark.png": {
+    "128": "/prepared-images/325c4417b3ca4af12012-128.webp",
+    "320": "/prepared-images/325c4417b3ca4af12012-320.webp",
+    "640": "/prepared-images/325c4417b3ca4af12012-640.webp",
+    "960": "/prepared-images/325c4417b3ca4af12012-960.webp",
+    "1440": "/prepared-images/325c4417b3ca4af12012-1100.webp",
+    "1920": "/prepared-images/325c4417b3ca4af12012-1100.webp"
+  },
+  "/brand/logo-header.png": {
+    "128": "/prepared-images/e7d1ff84cbc6180c3c17-128.webp",
+    "320": "/prepared-images/e7d1ff84cbc6180c3c17-320.webp",
+    "640": "/prepared-images/e7d1ff84cbc6180c3c17-640.webp",
+    "960": "/prepared-images/e7d1ff84cbc6180c3c17-960.webp",
+    "1440": "/prepared-images/e7d1ff84cbc6180c3c17-1100.webp",
+    "1920": "/prepared-images/e7d1ff84cbc6180c3c17-1100.webp"
+  },
+  "/brand/logo-mark.png": {
+    "128": "/prepared-images/9efd3626938ad4710953-128.webp",
+    "320": "/prepared-images/9efd3626938ad4710953-320.webp",
+    "640": "/prepared-images/9efd3626938ad4710953-640.webp",
+    "960": "/prepared-images/9efd3626938ad4710953-799.webp",
+    "1440": "/prepared-images/9efd3626938ad4710953-799.webp",
+    "1920": "/prepared-images/9efd3626938ad4710953-799.webp"
+  },
+  "/images/experiencias/dos-familias.jpg": {
+    "128": "/prepared-images/71b19e35357ae832bfd9-128.webp",
+    "320": "/prepared-images/71b19e35357ae832bfd9-320.webp",
+    "640": "/prepared-images/71b19e35357ae832bfd9-640.webp",
+    "960": "/prepared-images/71b19e35357ae832bfd9-960.webp",
+    "1440": "/prepared-images/71b19e35357ae832bfd9-1440.webp",
+    "1920": "/prepared-images/71b19e35357ae832bfd9-1450.webp"
+  },
+  "/images/experiencias/exclusivo.jpg": {
+    "128": "/prepared-images/834aaf6988236b6fd1b8-128.webp",
+    "320": "/prepared-images/834aaf6988236b6fd1b8-320.webp",
+    "640": "/prepared-images/834aaf6988236b6fd1b8-640.webp",
+    "960": "/prepared-images/834aaf6988236b6fd1b8-960.webp",
+    "1440": "/prepared-images/834aaf6988236b6fd1b8-1398.webp",
+    "1920": "/prepared-images/834aaf6988236b6fd1b8-1398.webp"
+  },
+  "/images/experiencias/para-dos.jpg": {
+    "128": "/prepared-images/2731e82d79bfdad5fd24-128.webp",
+    "320": "/prepared-images/2731e82d79bfdad5fd24-320.webp",
+    "640": "/prepared-images/2731e82d79bfdad5fd24-640.webp",
+    "960": "/prepared-images/2731e82d79bfdad5fd24-960.webp",
+    "1440": "/prepared-images/2731e82d79bfdad5fd24-1440.webp",
+    "1920": "/prepared-images/2731e82d79bfdad5fd24-1537.webp"
+  },
+  "/images/experiencias/plan-familiar.jpg": {
+    "128": "/prepared-images/f755f77e607f49ea55c5-128.webp",
+    "320": "/prepared-images/f755f77e607f49ea55c5-320.webp",
+    "640": "/prepared-images/f755f77e607f49ea55c5-640.webp",
+    "960": "/prepared-images/f755f77e607f49ea55c5-960.webp",
+    "1440": "/prepared-images/f755f77e607f49ea55c5-1440.webp",
+    "1920": "/prepared-images/f755f77e607f49ea55c5-1448.webp"
+  },
+  "/images/experiencias/siriri.jpg": {
+    "128": "/prepared-images/809474e68145502d921a-128.webp",
+    "320": "/prepared-images/809474e68145502d921a-320.webp",
+    "640": "/prepared-images/809474e68145502d921a-640.webp",
+    "960": "/prepared-images/809474e68145502d921a-960.webp",
+    "1440": "/prepared-images/809474e68145502d921a-1440.webp",
+    "1920": "/prepared-images/809474e68145502d921a-1532.webp"
+  },
+  "/images/exteriores/bbq-zona.jpg": {
+    "128": "/prepared-images/223949da46ba0e4fe1a3-128.webp",
+    "320": "/prepared-images/223949da46ba0e4fe1a3-320.webp",
+    "640": "/prepared-images/223949da46ba0e4fe1a3-640.webp",
+    "960": "/prepared-images/223949da46ba0e4fe1a3-960.webp",
+    "1440": "/prepared-images/223949da46ba0e4fe1a3-1440.webp",
+    "1920": "/prepared-images/223949da46ba0e4fe1a3-1920.webp"
+  },
+  "/images/exteriores/cabana-arboles.jpg": {
+    "128": "/prepared-images/a80bb55890c3fc550627-128.webp",
+    "320": "/prepared-images/a80bb55890c3fc550627-320.webp",
+    "640": "/prepared-images/a80bb55890c3fc550627-640.webp",
+    "960": "/prepared-images/a80bb55890c3fc550627-960.webp",
+    "1440": "/prepared-images/a80bb55890c3fc550627-1125.webp",
+    "1920": "/prepared-images/a80bb55890c3fc550627-1125.webp"
+  },
+  "/images/exteriores/cabana-fachada.jpg": {
+    "128": "/prepared-images/9e551bda913d0fd1271d-128.webp",
+    "320": "/prepared-images/9e551bda913d0fd1271d-320.webp",
+    "640": "/prepared-images/9e551bda913d0fd1271d-640.webp",
+    "960": "/prepared-images/9e551bda913d0fd1271d-960.webp",
+    "1440": "/prepared-images/9e551bda913d0fd1271d-1440.webp",
+    "1920": "/prepared-images/9e551bda913d0fd1271d-1920.webp"
+  },
+  "/images/exteriores/entorno-valle.jpg": {
+    "128": "/prepared-images/9028b1f02430cfe926ae-128.webp",
+    "320": "/prepared-images/9028b1f02430cfe926ae-320.webp",
+    "640": "/prepared-images/9028b1f02430cfe926ae-640.webp",
+    "960": "/prepared-images/9028b1f02430cfe926ae-960.webp",
+    "1440": "/prepared-images/9028b1f02430cfe926ae-1440.webp",
+    "1920": "/prepared-images/9028b1f02430cfe926ae-1500.webp"
+  },
+  "/images/exteriores/jardin-flores.jpg": {
+    "128": "/prepared-images/85b9e15b25c44b3eee35-128.webp",
+    "320": "/prepared-images/85b9e15b25c44b3eee35-320.webp",
+    "640": "/prepared-images/85b9e15b25c44b3eee35-640.webp",
+    "960": "/prepared-images/85b9e15b25c44b3eee35-960.webp",
+    "1440": "/prepared-images/85b9e15b25c44b3eee35-1440.webp",
+    "1920": "/prepared-images/85b9e15b25c44b3eee35-1920.webp"
+  },
+  "/images/exteriores/jardin-pergola.jpg": {
+    "128": "/prepared-images/472ae656d0d132254a20-128.webp",
+    "320": "/prepared-images/472ae656d0d132254a20-320.webp",
+    "640": "/prepared-images/472ae656d0d132254a20-640.webp",
+    "960": "/prepared-images/472ae656d0d132254a20-960.webp",
+    "1440": "/prepared-images/472ae656d0d132254a20-1440.webp",
+    "1920": "/prepared-images/472ae656d0d132254a20-1920.webp"
+  },
+  "/images/exteriores/jardin-verde.jpg": {
+    "128": "/prepared-images/e2f19cf42ed356dcc03c-128.webp",
+    "320": "/prepared-images/e2f19cf42ed356dcc03c-320.webp",
+    "640": "/prepared-images/e2f19cf42ed356dcc03c-640.webp",
+    "960": "/prepared-images/e2f19cf42ed356dcc03c-960.webp",
+    "1440": "/prepared-images/e2f19cf42ed356dcc03c-1440.webp",
+    "1920": "/prepared-images/e2f19cf42ed356dcc03c-1920.webp"
+  },
+  "/images/exteriores/mirador-dia.jpg": {
+    "128": "/prepared-images/e3d93ac0a3a234e8d406-128.webp",
+    "320": "/prepared-images/e3d93ac0a3a234e8d406-320.webp",
+    "640": "/prepared-images/e3d93ac0a3a234e8d406-640.webp",
+    "960": "/prepared-images/e3d93ac0a3a234e8d406-960.webp",
+    "1440": "/prepared-images/e3d93ac0a3a234e8d406-1440.webp",
+    "1920": "/prepared-images/e3d93ac0a3a234e8d406-1920.webp"
+  },
+  "/images/exteriores/paisaje-piscina.jpg": {
+    "128": "/prepared-images/5e09328d083171b96c25-128.webp",
+    "320": "/prepared-images/5e09328d083171b96c25-320.webp",
+    "640": "/prepared-images/5e09328d083171b96c25-640.webp",
+    "960": "/prepared-images/5e09328d083171b96c25-960.webp",
+    "1440": "/prepared-images/5e09328d083171b96c25-1440.webp",
+    "1920": "/prepared-images/5e09328d083171b96c25-1920.webp"
+  },
+  "/images/exteriores/panoramica-lago.jpg": {
+    "128": "/prepared-images/dd1374aae1113d933c3b-128.webp",
+    "320": "/prepared-images/dd1374aae1113d933c3b-320.webp",
+    "640": "/prepared-images/dd1374aae1113d933c3b-640.webp",
+    "960": "/prepared-images/dd1374aae1113d933c3b-960.webp",
+    "1440": "/prepared-images/dd1374aae1113d933c3b-1440.webp",
+    "1920": "/prepared-images/dd1374aae1113d933c3b-1920.webp"
+  },
+  "/images/galeria/barranquero-cocina.jpg": {
+    "128": "/prepared-images/bf2f25af32d104a21758-128.webp",
+    "320": "/prepared-images/bf2f25af32d104a21758-320.webp",
+    "640": "/prepared-images/bf2f25af32d104a21758-640.webp",
+    "960": "/prepared-images/bf2f25af32d104a21758-960.webp",
+    "1440": "/prepared-images/bf2f25af32d104a21758-1440.webp",
+    "1920": "/prepared-images/bf2f25af32d104a21758-1536.webp"
+  },
+  "/images/galeria/barranquero-sala-2.jpg": {
+    "128": "/prepared-images/514410b5eb523c2aef27-128.webp",
+    "320": "/prepared-images/514410b5eb523c2aef27-320.webp",
+    "640": "/prepared-images/514410b5eb523c2aef27-640.webp",
+    "960": "/prepared-images/514410b5eb523c2aef27-960.webp",
+    "1440": "/prepared-images/514410b5eb523c2aef27-1440.webp",
+    "1920": "/prepared-images/514410b5eb523c2aef27-1536.webp"
+  },
+  "/images/galeria/barranquero-sala-detalle.jpg": {
+    "128": "/prepared-images/ad258dd9367bb52bec89-128.webp",
+    "320": "/prepared-images/ad258dd9367bb52bec89-320.webp",
+    "640": "/prepared-images/ad258dd9367bb52bec89-640.webp",
+    "960": "/prepared-images/ad258dd9367bb52bec89-960.webp",
+    "1440": "/prepared-images/ad258dd9367bb52bec89-1440.webp",
+    "1920": "/prepared-images/ad258dd9367bb52bec89-1536.webp"
+  },
+  "/images/galeria/barranquero-sala.jpg": {
+    "128": "/prepared-images/111acb04ef6623ff115a-128.webp",
+    "320": "/prepared-images/111acb04ef6623ff115a-320.webp",
+    "640": "/prepared-images/111acb04ef6623ff115a-640.webp",
+    "960": "/prepared-images/111acb04ef6623ff115a-960.webp",
+    "1440": "/prepared-images/111acb04ef6623ff115a-1440.webp",
+    "1920": "/prepared-images/111acb04ef6623ff115a-1536.webp"
+  },
+  "/images/galeria/guacharaca-bano-principal.jpg": {
+    "128": "/prepared-images/a52ecc017312b39ae8e3-128.webp",
+    "320": "/prepared-images/a52ecc017312b39ae8e3-320.webp",
+    "640": "/prepared-images/a52ecc017312b39ae8e3-640.webp",
+    "960": "/prepared-images/a52ecc017312b39ae8e3-960.webp",
+    "1440": "/prepared-images/a52ecc017312b39ae8e3-1440.webp",
+    "1920": "/prepared-images/a52ecc017312b39ae8e3-1536.webp"
+  },
+  "/images/galeria/guacharaca-bbq-terraza.jpg": {
+    "128": "/prepared-images/62c81f01aba4778081fb-128.webp",
+    "320": "/prepared-images/62c81f01aba4778081fb-320.webp",
+    "640": "/prepared-images/62c81f01aba4778081fb-640.webp",
+    "960": "/prepared-images/62c81f01aba4778081fb-960.webp",
+    "1440": "/prepared-images/62c81f01aba4778081fb-1440.webp",
+    "1920": "/prepared-images/62c81f01aba4778081fb-1537.webp"
+  },
+  "/images/galeria/guacharaca-bbq.jpg": {
+    "128": "/prepared-images/592f87676c994ad4b11b-128.webp",
+    "320": "/prepared-images/592f87676c994ad4b11b-320.webp",
+    "640": "/prepared-images/592f87676c994ad4b11b-640.webp",
+    "960": "/prepared-images/592f87676c994ad4b11b-960.webp",
+    "1440": "/prepared-images/592f87676c994ad4b11b-1440.webp",
+    "1920": "/prepared-images/592f87676c994ad4b11b-1536.webp"
+  },
+  "/images/galeria/guacharaca-detalles.jpg": {
+    "128": "/prepared-images/cf96c69494d7b795606c-128.webp",
+    "320": "/prepared-images/cf96c69494d7b795606c-320.webp",
+    "640": "/prepared-images/cf96c69494d7b795606c-640.webp",
+    "960": "/prepared-images/cf96c69494d7b795606c-960.webp",
+    "1440": "/prepared-images/cf96c69494d7b795606c-1440.webp",
+    "1920": "/prepared-images/cf96c69494d7b795606c-1537.webp"
+  },
+  "/images/galeria/guacharaca-habitacion-principal-2.jpg": {
+    "128": "/prepared-images/667ffdb1a3cae7a6c702-128.webp",
+    "320": "/prepared-images/667ffdb1a3cae7a6c702-320.webp",
+    "640": "/prepared-images/667ffdb1a3cae7a6c702-640.webp",
+    "960": "/prepared-images/667ffdb1a3cae7a6c702-960.webp",
+    "1440": "/prepared-images/667ffdb1a3cae7a6c702-1440.webp",
+    "1920": "/prepared-images/667ffdb1a3cae7a6c702-1536.webp"
+  },
+  "/images/galeria/guacharaca-habitacion-principal.jpg": {
+    "128": "/prepared-images/cceeb2c85deac0f2b2b9-128.webp",
+    "320": "/prepared-images/cceeb2c85deac0f2b2b9-320.webp",
+    "640": "/prepared-images/cceeb2c85deac0f2b2b9-640.webp",
+    "960": "/prepared-images/cceeb2c85deac0f2b2b9-960.webp",
+    "1440": "/prepared-images/cceeb2c85deac0f2b2b9-1402.webp",
+    "1920": "/prepared-images/cceeb2c85deac0f2b2b9-1402.webp"
+  },
+  "/images/galeria/guacharaca-sala-detalle.jpg": {
+    "128": "/prepared-images/179c01d588c0b03513c2-128.webp",
+    "320": "/prepared-images/179c01d588c0b03513c2-320.webp",
+    "640": "/prepared-images/179c01d588c0b03513c2-640.webp",
+    "960": "/prepared-images/179c01d588c0b03513c2-960.webp",
+    "1440": "/prepared-images/179c01d588c0b03513c2-1440.webp",
+    "1920": "/prepared-images/179c01d588c0b03513c2-1536.webp"
+  },
+  "/images/galeria/siriri-cocina.jpg": {
+    "128": "/prepared-images/4e44af22ea6c10c56a29-128.webp",
+    "320": "/prepared-images/4e44af22ea6c10c56a29-320.webp",
+    "640": "/prepared-images/4e44af22ea6c10c56a29-640.webp",
+    "960": "/prepared-images/4e44af22ea6c10c56a29-960.webp",
+    "1440": "/prepared-images/4e44af22ea6c10c56a29-1402.webp",
+    "1920": "/prepared-images/4e44af22ea6c10c56a29-1402.webp"
+  },
+  "/images/galeria/siriri-comedor.jpg": {
+    "128": "/prepared-images/a5354b61827c169b5da7-128.webp",
+    "320": "/prepared-images/a5354b61827c169b5da7-320.webp",
+    "640": "/prepared-images/a5354b61827c169b5da7-640.webp",
+    "960": "/prepared-images/a5354b61827c169b5da7-960.webp",
+    "1440": "/prepared-images/a5354b61827c169b5da7-1402.webp",
+    "1920": "/prepared-images/a5354b61827c169b5da7-1402.webp"
+  },
+  "/images/guacharaca/bano.jpg": {
+    "128": "/prepared-images/b0c65aadd8909a382a34-128.webp",
+    "320": "/prepared-images/b0c65aadd8909a382a34-320.webp",
+    "640": "/prepared-images/b0c65aadd8909a382a34-640.webp",
+    "960": "/prepared-images/b0c65aadd8909a382a34-960.webp",
+    "1440": "/prepared-images/b0c65aadd8909a382a34-1440.webp",
+    "1920": "/prepared-images/b0c65aadd8909a382a34-1920.webp"
+  },
+  "/images/guacharaca/bbq-parrilla.jpg": {
+    "128": "/prepared-images/96de9f9c0f8dd91d4125-128.webp",
+    "320": "/prepared-images/96de9f9c0f8dd91d4125-320.webp",
+    "640": "/prepared-images/96de9f9c0f8dd91d4125-640.webp",
+    "960": "/prepared-images/96de9f9c0f8dd91d4125-960.webp",
+    "1440": "/prepared-images/96de9f9c0f8dd91d4125-1440.webp",
+    "1920": "/prepared-images/96de9f9c0f8dd91d4125-1920.webp"
+  },
+  "/images/guacharaca/ducha.jpg": {
+    "128": "/prepared-images/c9fd46a8d9f8de7b2609-128.webp",
+    "320": "/prepared-images/c9fd46a8d9f8de7b2609-320.webp",
+    "640": "/prepared-images/c9fd46a8d9f8de7b2609-640.webp",
+    "960": "/prepared-images/c9fd46a8d9f8de7b2609-960.webp",
+    "1440": "/prepared-images/c9fd46a8d9f8de7b2609-1440.webp",
+    "1920": "/prepared-images/c9fd46a8d9f8de7b2609-1824.webp"
+  },
+  "/images/guacharaca/fachada.jpg": {
+    "128": "/prepared-images/54fb39c1eb6b364f9a53-128.webp",
+    "320": "/prepared-images/54fb39c1eb6b364f9a53-320.webp",
+    "640": "/prepared-images/54fb39c1eb6b364f9a53-640.webp",
+    "960": "/prepared-images/54fb39c1eb6b364f9a53-960.webp",
+    "1440": "/prepared-images/54fb39c1eb6b364f9a53-1440.webp",
+    "1920": "/prepared-images/54fb39c1eb6b364f9a53-1920.webp"
+  },
+  "/images/guacharaca/habitacion-auxiliar.jpg": {
+    "128": "/prepared-images/07abd1edd7d6936b39bf-128.webp",
+    "320": "/prepared-images/07abd1edd7d6936b39bf-320.webp",
+    "640": "/prepared-images/07abd1edd7d6936b39bf-640.webp",
+    "960": "/prepared-images/07abd1edd7d6936b39bf-960.webp",
+    "1440": "/prepared-images/07abd1edd7d6936b39bf-1440.webp",
+    "1920": "/prepared-images/07abd1edd7d6936b39bf-1920.webp"
+  },
+  "/images/guacharaca/habitacion-literas.jpg": {
+    "128": "/prepared-images/82d204a5efd171345f5c-128.webp",
+    "320": "/prepared-images/82d204a5efd171345f5c-320.webp",
+    "640": "/prepared-images/82d204a5efd171345f5c-640.webp",
+    "960": "/prepared-images/82d204a5efd171345f5c-960.webp",
+    "1440": "/prepared-images/82d204a5efd171345f5c-1440.webp",
+    "1920": "/prepared-images/82d204a5efd171345f5c-1920.webp"
+  },
+  "/images/guacharaca/habitacion-principal.jpg": {
+    "128": "/prepared-images/1036c80b8003431df6b7-128.webp",
+    "320": "/prepared-images/1036c80b8003431df6b7-320.webp",
+    "640": "/prepared-images/1036c80b8003431df6b7-640.webp",
+    "960": "/prepared-images/1036c80b8003431df6b7-960.webp",
+    "1440": "/prepared-images/1036c80b8003431df6b7-1440.webp",
+    "1920": "/prepared-images/1036c80b8003431df6b7-1920.webp"
+  },
+  "/images/guacharaca/noche-jardin.jpg": {
+    "128": "/prepared-images/5abed72bb2da30f80785-128.webp",
+    "320": "/prepared-images/5abed72bb2da30f80785-320.webp",
+    "640": "/prepared-images/5abed72bb2da30f80785-640.webp",
+    "960": "/prepared-images/5abed72bb2da30f80785-960.webp",
+    "1440": "/prepared-images/5abed72bb2da30f80785-1440.webp",
+    "1920": "/prepared-images/5abed72bb2da30f80785-1920.webp"
+  },
+  "/images/hero/hero-espigas.jpg": {
+    "128": "/prepared-images/bc9e18e08cd9bf8a20ee-128.webp",
+    "320": "/prepared-images/bc9e18e08cd9bf8a20ee-320.webp",
+    "640": "/prepared-images/bc9e18e08cd9bf8a20ee-640.webp",
+    "960": "/prepared-images/bc9e18e08cd9bf8a20ee-960.webp",
+    "1440": "/prepared-images/bc9e18e08cd9bf8a20ee-1280.webp",
+    "1920": "/prepared-images/bc9e18e08cd9bf8a20ee-1280.webp"
+  },
+  "/images/interiores/bano-ducha.jpg": {
+    "128": "/prepared-images/05f5c9e3091895b584cf-128.webp",
+    "320": "/prepared-images/05f5c9e3091895b584cf-320.webp",
+    "640": "/prepared-images/05f5c9e3091895b584cf-640.webp",
+    "960": "/prepared-images/05f5c9e3091895b584cf-960.webp",
+    "1440": "/prepared-images/05f5c9e3091895b584cf-1440.webp",
+    "1920": "/prepared-images/05f5c9e3091895b584cf-1920.webp"
+  },
+  "/images/interiores/bano-lavamanos.jpg": {
+    "128": "/prepared-images/6501c1490c4af1119fe0-128.webp",
+    "320": "/prepared-images/6501c1490c4af1119fe0-320.webp",
+    "640": "/prepared-images/6501c1490c4af1119fe0-640.webp",
+    "960": "/prepared-images/6501c1490c4af1119fe0-960.webp",
+    "1440": "/prepared-images/6501c1490c4af1119fe0-1440.webp",
+    "1920": "/prepared-images/6501c1490c4af1119fe0-1920.webp"
+  },
+  "/images/interiores/cocina.jpg": {
+    "128": "/prepared-images/4897f30c0a027fc670ba-128.webp",
+    "320": "/prepared-images/4897f30c0a027fc670ba-320.webp",
+    "640": "/prepared-images/4897f30c0a027fc670ba-640.webp",
+    "960": "/prepared-images/4897f30c0a027fc670ba-960.webp",
+    "1440": "/prepared-images/4897f30c0a027fc670ba-1440.webp",
+    "1920": "/prepared-images/4897f30c0a027fc670ba-1920.webp"
+  },
+  "/images/interiores/comedor-flores.jpg": {
+    "128": "/prepared-images/8c05b2224520fdbeab84-128.webp",
+    "320": "/prepared-images/8c05b2224520fdbeab84-320.webp",
+    "640": "/prepared-images/8c05b2224520fdbeab84-640.webp",
+    "960": "/prepared-images/8c05b2224520fdbeab84-960.webp",
+    "1440": "/prepared-images/8c05b2224520fdbeab84-1440.webp",
+    "1920": "/prepared-images/8c05b2224520fdbeab84-1920.webp"
+  },
+  "/images/interiores/comedor.jpg": {
+    "128": "/prepared-images/a04c7dbf15262ab27d3d-128.webp",
+    "320": "/prepared-images/a04c7dbf15262ab27d3d-320.webp",
+    "640": "/prepared-images/a04c7dbf15262ab27d3d-640.webp",
+    "960": "/prepared-images/a04c7dbf15262ab27d3d-960.webp",
+    "1440": "/prepared-images/a04c7dbf15262ab27d3d-1333.webp",
+    "1920": "/prepared-images/a04c7dbf15262ab27d3d-1333.webp"
+  },
+  "/images/interiores/ducha-exterior.jpg": {
+    "128": "/prepared-images/638ca06245ab8946e2e8-128.webp",
+    "320": "/prepared-images/638ca06245ab8946e2e8-320.webp",
+    "640": "/prepared-images/638ca06245ab8946e2e8-640.webp",
+    "960": "/prepared-images/638ca06245ab8946e2e8-960.webp",
+    "1440": "/prepared-images/638ca06245ab8946e2e8-1440.webp",
+    "1920": "/prepared-images/638ca06245ab8946e2e8-1920.webp"
+  },
+  "/images/interiores/habitacion-cama.jpg": {
+    "128": "/prepared-images/eb6ecceb5a77046b2a64-128.webp",
+    "320": "/prepared-images/eb6ecceb5a77046b2a64-320.webp",
+    "640": "/prepared-images/eb6ecceb5a77046b2a64-640.webp",
+    "960": "/prepared-images/eb6ecceb5a77046b2a64-960.webp",
+    "1440": "/prepared-images/eb6ecceb5a77046b2a64-1440.webp",
+    "1920": "/prepared-images/eb6ecceb5a77046b2a64-1920.webp"
+  },
+  "/images/interiores/habitacion-literas.jpg": {
+    "128": "/prepared-images/df4902bc3e1d6eecd904-128.webp",
+    "320": "/prepared-images/df4902bc3e1d6eecd904-320.webp",
+    "640": "/prepared-images/df4902bc3e1d6eecd904-640.webp",
+    "960": "/prepared-images/df4902bc3e1d6eecd904-960.webp",
+    "1440": "/prepared-images/df4902bc3e1d6eecd904-1440.webp",
+    "1920": "/prepared-images/df4902bc3e1d6eecd904-1920.webp"
+  },
+  "/images/interiores/habitacion-literas2.jpg": {
+    "128": "/prepared-images/38c54b8a16ef23fabc29-128.webp",
+    "320": "/prepared-images/38c54b8a16ef23fabc29-320.webp",
+    "640": "/prepared-images/38c54b8a16ef23fabc29-640.webp",
+    "960": "/prepared-images/38c54b8a16ef23fabc29-960.webp",
+    "1440": "/prepared-images/38c54b8a16ef23fabc29-1440.webp",
+    "1920": "/prepared-images/38c54b8a16ef23fabc29-1920.webp"
+  },
+  "/images/interiores/sala-escalera.jpg": {
+    "128": "/prepared-images/da45808d7a9461ed6a3c-128.webp",
+    "320": "/prepared-images/da45808d7a9461ed6a3c-320.webp",
+    "640": "/prepared-images/da45808d7a9461ed6a3c-640.webp",
+    "960": "/prepared-images/da45808d7a9461ed6a3c-960.webp",
+    "1440": "/prepared-images/da45808d7a9461ed6a3c-1440.webp",
+    "1920": "/prepared-images/da45808d7a9461ed6a3c-1920.webp"
+  },
+  "/images/interiores/sala.jpg": {
+    "128": "/prepared-images/61d88717f69e1fe66ea5-128.webp",
+    "320": "/prepared-images/61d88717f69e1fe66ea5-320.webp",
+    "640": "/prepared-images/61d88717f69e1fe66ea5-640.webp",
+    "960": "/prepared-images/61d88717f69e1fe66ea5-960.webp",
+    "1440": "/prepared-images/61d88717f69e1fe66ea5-1440.webp",
+    "1920": "/prepared-images/61d88717f69e1fe66ea5-1920.webp"
+  },
+  "/images/jacuzzi/jacuzzi-atardecer.jpg": {
+    "128": "/prepared-images/9f4866a9c146462c56df-128.webp",
+    "320": "/prepared-images/9f4866a9c146462c56df-320.webp",
+    "640": "/prepared-images/9f4866a9c146462c56df-640.webp",
+    "960": "/prepared-images/9f4866a9c146462c56df-960.webp",
+    "1440": "/prepared-images/9f4866a9c146462c56df-1440.webp",
+    "1920": "/prepared-images/9f4866a9c146462c56df-1920.webp"
+  },
+  "/images/jacuzzi/jacuzzi-detalle.jpg": {
+    "128": "/prepared-images/f59382c423de2423a615-128.webp",
+    "320": "/prepared-images/f59382c423de2423a615-320.webp",
+    "640": "/prepared-images/f59382c423de2423a615-640.webp",
+    "960": "/prepared-images/f59382c423de2423a615-960.webp",
+    "1440": "/prepared-images/f59382c423de2423a615-1440.webp",
+    "1920": "/prepared-images/f59382c423de2423a615-1920.webp"
+  },
+  "/images/lugar/fogatero-jardines.jpg": {
+    "128": "/prepared-images/324bd70cb4b98fd2bb55-128.webp",
+    "320": "/prepared-images/324bd70cb4b98fd2bb55-320.webp",
+    "640": "/prepared-images/324bd70cb4b98fd2bb55-640.webp",
+    "960": "/prepared-images/324bd70cb4b98fd2bb55-960.webp",
+    "1440": "/prepared-images/324bd70cb4b98fd2bb55-1440.webp",
+    "1920": "/prepared-images/324bd70cb4b98fd2bb55-1493.webp"
+  },
+  "/images/lugar/fogatero-noche.jpg": {
+    "128": "/prepared-images/eb51664bcdb5f3a97ce5-128.webp",
+    "320": "/prepared-images/eb51664bcdb5f3a97ce5-320.webp",
+    "640": "/prepared-images/eb51664bcdb5f3a97ce5-640.webp",
+    "960": "/prepared-images/eb51664bcdb5f3a97ce5-960.webp",
+    "1440": "/prepared-images/eb51664bcdb5f3a97ce5-1440.webp",
+    "1920": "/prepared-images/eb51664bcdb5f3a97ce5-1498.webp"
+  },
+  "/images/lugar/zona-social.jpg": {
+    "128": "/prepared-images/aa20cf151b53d00c8f68-128.webp",
+    "320": "/prepared-images/aa20cf151b53d00c8f68-320.webp",
+    "640": "/prepared-images/aa20cf151b53d00c8f68-640.webp",
+    "960": "/prepared-images/aa20cf151b53d00c8f68-960.webp",
+    "1440": "/prepared-images/aa20cf151b53d00c8f68-1440.webp",
+    "1920": "/prepared-images/aa20cf151b53d00c8f68-1514.webp"
+  },
+  "/images/momentos/amanecer-terraza.jpg": {
+    "128": "/prepared-images/eb640f67dd809eec76eb-128.webp",
+    "320": "/prepared-images/eb640f67dd809eec76eb-320.webp",
+    "640": "/prepared-images/eb640f67dd809eec76eb-640.webp",
+    "960": "/prepared-images/eb640f67dd809eec76eb-960.webp",
+    "1440": "/prepared-images/eb640f67dd809eec76eb-1200.webp",
+    "1920": "/prepared-images/eb640f67dd809eec76eb-1200.webp"
+  },
+  "/images/momentos/atardecer-hojas.jpg": {
+    "128": "/prepared-images/fbc55f27f271bae84689-128.webp",
+    "320": "/prepared-images/fbc55f27f271bae84689-320.webp",
+    "640": "/prepared-images/fbc55f27f271bae84689-640.webp",
+    "960": "/prepared-images/fbc55f27f271bae84689-960.webp",
+    "1440": "/prepared-images/fbc55f27f271bae84689-960.webp",
+    "1920": "/prepared-images/fbc55f27f271bae84689-960.webp"
+  },
+  "/images/momentos/fogatero-personas.jpg": {
+    "128": "/prepared-images/28d629264514c6e83c00-128.webp",
+    "320": "/prepared-images/28d629264514c6e83c00-320.webp",
+    "640": "/prepared-images/28d629264514c6e83c00-640.webp",
+    "960": "/prepared-images/28d629264514c6e83c00-960.webp",
+    "1440": "/prepared-images/28d629264514c6e83c00-1440.webp",
+    "1920": "/prepared-images/28d629264514c6e83c00-1920.webp"
+  },
+  "/images/momentos/luna-lago.jpg": {
+    "128": "/prepared-images/6e37d6c56ffdf2aacb00-128.webp",
+    "320": "/prepared-images/6e37d6c56ffdf2aacb00-320.webp",
+    "640": "/prepared-images/6e37d6c56ffdf2aacb00-640.webp",
+    "960": "/prepared-images/6e37d6c56ffdf2aacb00-960.webp",
+    "1440": "/prepared-images/6e37d6c56ffdf2aacb00-1440.webp",
+    "1920": "/prepared-images/6e37d6c56ffdf2aacb00-1920.webp"
+  },
+  "/images/momentos/luna-sendero.jpg": {
+    "128": "/prepared-images/cb85d0cd2e93f63a52a7-128.webp",
+    "320": "/prepared-images/cb85d0cd2e93f63a52a7-320.webp",
+    "640": "/prepared-images/cb85d0cd2e93f63a52a7-640.webp",
+    "960": "/prepared-images/cb85d0cd2e93f63a52a7-960.webp",
+    "1440": "/prepared-images/cb85d0cd2e93f63a52a7-1440.webp",
+    "1920": "/prepared-images/cb85d0cd2e93f63a52a7-1920.webp"
+  },
+  "/images/momentos/mirador-noche.jpg": {
+    "128": "/prepared-images/f031d0944cfd238d2a83-128.webp",
+    "320": "/prepared-images/f031d0944cfd238d2a83-320.webp",
+    "640": "/prepared-images/f031d0944cfd238d2a83-640.webp",
+    "960": "/prepared-images/f031d0944cfd238d2a83-960.webp",
+    "1440": "/prepared-images/f031d0944cfd238d2a83-1440.webp",
+    "1920": "/prepared-images/f031d0944cfd238d2a83-1920.webp"
+  },
+  "/images/momentos/noche-mirador.jpg": {
+    "128": "/prepared-images/faa6f79b8fd2d1fb845e-128.webp",
+    "320": "/prepared-images/faa6f79b8fd2d1fb845e-320.webp",
+    "640": "/prepared-images/faa6f79b8fd2d1fb845e-640.webp",
+    "960": "/prepared-images/faa6f79b8fd2d1fb845e-960.webp",
+    "1440": "/prepared-images/faa6f79b8fd2d1fb845e-1440.webp",
+    "1920": "/prepared-images/faa6f79b8fd2d1fb845e-1920.webp"
+  },
+  "/images/momentos/tarde-casa-jacuzzi.jpg": {
+    "128": "/prepared-images/92d85b91abffe16b328f-128.webp",
+    "320": "/prepared-images/92d85b91abffe16b328f-320.webp",
+    "640": "/prepared-images/92d85b91abffe16b328f-640.webp",
+    "960": "/prepared-images/92d85b91abffe16b328f-960.webp",
+    "1440": "/prepared-images/92d85b91abffe16b328f-1440.webp",
+    "1920": "/prepared-images/92d85b91abffe16b328f-1920.webp"
+  },
+  "/images/naturaleza/cafetal.jpg": {
+    "128": "/prepared-images/382b46fb8de7ad04e6e8-128.webp",
+    "320": "/prepared-images/382b46fb8de7ad04e6e8-320.webp",
+    "640": "/prepared-images/382b46fb8de7ad04e6e8-640.webp",
+    "960": "/prepared-images/382b46fb8de7ad04e6e8-960.webp",
+    "1440": "/prepared-images/382b46fb8de7ad04e6e8-1440.webp",
+    "1920": "/prepared-images/382b46fb8de7ad04e6e8-1920.webp"
+  },
+  "/images/naturaleza/drone-bosque.jpg": {
+    "128": "/prepared-images/461d1e36bf2dca4c23b3-128.webp",
+    "320": "/prepared-images/461d1e36bf2dca4c23b3-320.webp",
+    "640": "/prepared-images/461d1e36bf2dca4c23b3-640.webp",
+    "960": "/prepared-images/461d1e36bf2dca4c23b3-960.webp",
+    "1440": "/prepared-images/461d1e36bf2dca4c23b3-1440.webp",
+    "1920": "/prepared-images/461d1e36bf2dca4c23b3-1920.webp"
+  },
+  "/images/naturaleza/flor-roja.jpg": {
+    "128": "/prepared-images/2bb493b192edb9cc7d31-128.webp",
+    "320": "/prepared-images/2bb493b192edb9cc7d31-320.webp",
+    "640": "/prepared-images/2bb493b192edb9cc7d31-640.webp",
+    "960": "/prepared-images/2bb493b192edb9cc7d31-960.webp",
+    "1440": "/prepared-images/2bb493b192edb9cc7d31-1125.webp",
+    "1920": "/prepared-images/2bb493b192edb9cc7d31-1125.webp"
+  },
+  "/images/naturaleza/flores-amarillas.jpg": {
+    "128": "/prepared-images/24e8103dddf79d657f5b-128.webp",
+    "320": "/prepared-images/24e8103dddf79d657f5b-320.webp",
+    "640": "/prepared-images/24e8103dddf79d657f5b-640.webp",
+    "960": "/prepared-images/24e8103dddf79d657f5b-960.webp",
+    "1440": "/prepared-images/24e8103dddf79d657f5b-1440.webp",
+    "1920": "/prepared-images/24e8103dddf79d657f5b-1600.webp"
+  },
+  "/images/naturaleza/heliconia.jpg": {
+    "128": "/prepared-images/b5645845e115e914fe38-128.webp",
+    "320": "/prepared-images/b5645845e115e914fe38-320.webp",
+    "640": "/prepared-images/b5645845e115e914fe38-640.webp",
+    "960": "/prepared-images/b5645845e115e914fe38-960.webp",
+    "1440": "/prepared-images/b5645845e115e914fe38-1125.webp",
+    "1920": "/prepared-images/b5645845e115e914fe38-1125.webp"
+  },
+  "/images/naturaleza/orquidea.jpg": {
+    "128": "/prepared-images/c39f751f8e9885856f06-128.webp",
+    "320": "/prepared-images/c39f751f8e9885856f06-320.webp",
+    "640": "/prepared-images/c39f751f8e9885856f06-640.webp",
+    "960": "/prepared-images/c39f751f8e9885856f06-960.webp",
+    "1440": "/prepared-images/c39f751f8e9885856f06-1440.webp",
+    "1920": "/prepared-images/c39f751f8e9885856f06-1500.webp"
+  },
+  "/images/naturaleza/palma.jpg": {
+    "128": "/prepared-images/52d983dbec2aa27c9a82-128.webp",
+    "320": "/prepared-images/52d983dbec2aa27c9a82-320.webp",
+    "640": "/prepared-images/52d983dbec2aa27c9a82-640.webp",
+    "960": "/prepared-images/52d983dbec2aa27c9a82-960.webp",
+    "1440": "/prepared-images/52d983dbec2aa27c9a82-1440.webp",
+    "1920": "/prepared-images/52d983dbec2aa27c9a82-1500.webp"
+  },
+  "/images/og-cover.jpg": {
+    "128": "/prepared-images/a47cbafaf5eec37a27a2-128.webp",
+    "320": "/prepared-images/a47cbafaf5eec37a27a2-320.webp",
+    "640": "/prepared-images/a47cbafaf5eec37a27a2-640.webp",
+    "960": "/prepared-images/a47cbafaf5eec37a27a2-960.webp",
+    "1440": "/prepared-images/a47cbafaf5eec37a27a2-1200.webp",
+    "1920": "/prepared-images/a47cbafaf5eec37a27a2-1200.webp"
+  }
+}
